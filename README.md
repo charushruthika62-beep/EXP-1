@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** |Charu suruthika  | **Reg. No.:** | 26019604 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 4/12/2026| **Batch / Section:** | ODD JUNIOR|
 
 ---
 
@@ -53,14 +53,20 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/2bd7e443-f54c-4aa3-9548-5dd14ae06247" />
+OUTPUT:
+<img width="1053" height="781" alt="image" src="https://github.com/user-attachments/assets/745fc84d-d1e4-4b52-8d77-9627777ffc03" />
 
-*[ Insert the KVL circuit diagram here ]*
 
-**Figure 1:** KVL verification circuit
+
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="740" height="632" alt="image" src="https://github.com/user-attachments/assets/e194ec4d-7abe-4716-a40a-2cb0017d8f57" />
+
+OUTPUT:
+<img width="1402" height="1599" alt="670785045-5372fdf0-7f2e-4a0b-94ef-f3aa2f2e4cbe" src="https://github.com/user-attachments/assets/9d3e0533-38f6-4c57-9a39-9e7a115e6926" />
+<img width="716" height="643" alt="image" src="https://github.com/user-attachments/assets/331127e2-8f1e-456d-a233-123d0464e97d" />
 
 **Figure 2:** KCL verification circuit
 
@@ -70,13 +76,14 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+<img width="1053" height="781" alt="image" src="https://github.com/user-attachments/assets/69ebdaab-a45a-4eb3-9285-aad4dbf10e43" />
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
+<img width="716" height="643" alt="image" src="https://github.com/user-attachments/assets/6bb636ed-186a-40bf-a1af-07f8cd505498" />
+
 
 **Figure 4:** Proteus simulation of KCL circuit
 
@@ -99,6 +106,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## CALCULATIONS
 
 ### A. KVL
+<img width="1402" height="1599" alt="image" src="https://github.com/user-attachments/assets/0e2d39b9-35b6-4a58-bf4f-b3ace5096e1e" />
 
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
@@ -109,6 +117,7 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 **Figure 5:** KVL calculation
 
 ### B. KCL
+<img width="1438" height="1599" alt="image" src="https://github.com/user-attachments/assets/26361ea7-6527-41ca-9d6c-3da3e6805c0a" />
 
 According to KCL, **It = I1 + I2 + I3**.
 
